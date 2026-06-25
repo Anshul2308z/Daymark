@@ -8,7 +8,7 @@ export default function Home() {
     <h1 className="text-center padding-20 text-4xl">Daymark</h1>
     <p className="text-center padding-20 text-lg italic">"AI-powered reflection journal"</p>
     </div>
-    <Button className="w-60 mx-auto">
+    <Button className="w-60 mx-auto bg-black text-white">
       Create Today's Note
     </Button>
     </>
